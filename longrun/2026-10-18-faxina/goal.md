@@ -13,7 +13,7 @@ explicavideo v2 PT 16:9 (modo aula, ilustrações próprias + shots animados) e 
 ## Critérios de pronto (verificáveis)
 
 **Funçêo**
-- [ ] `ls ~/projetos/output/explica-faxina-agentes/v2/final/*-pt.mp4` → existe; duraçêo 150–300 s
+- [ ] `ls ~/projetos/output/explica-arckhe-faxina-agentes/v2/final/*-pt.mp4` → existe; duraçêo 150–300 s
 - [ ] `build_block.py 1 --strict` → 0 warnings; `validar_visual.py` → OK
 - [ ] frame 0 mostra a capa do ganho com texto legível (recorte 3×)
 - [ ] `ls ~/projetos/reel7etapas/edicoes/*faxina*/build/video.mp4` → existe; validar → aprovado

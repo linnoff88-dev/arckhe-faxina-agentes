@@ -14,8 +14,8 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## 🎬 Vídeos
 
-- Explicativo 16:9: https://github.com/linnoff88-dev/faxina-agentes/releases/download/video-v1.0.0/faxina-agentes-16x9.mp4
-- Reel 9:16: https://github.com/linnoff88-dev/faxina-agentes/releases/download/video-v1.0.0/faxina-agentes-reel.mp4
+- Explicativo 16:9: https://github.com/linnoff88-dev/arckhe-faxina-agentes/releases/download/video-v1.0.0/faxina-agentes-16x9.mp4
+- Reel 9:16: https://github.com/linnoff88-dev/arckhe-faxina-agentes/releases/download/video-v1.0.0/faxina-agentes-reel.mp4
 - Players no guia: https://linnoff88-dev.github.io/
 
 ## Os 6 passos

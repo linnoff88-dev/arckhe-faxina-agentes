@@ -1,5 +1,5 @@
 # Estado (18/10/2026 ~05:10)
-- FEITO: roteiro ~/projetos/output/explica-faxina-agentes/roteiro/pt.json (9 cenas, 3628 chars); configs explicavideos/examples/faxina-agentes{,-v2}.json; prepare ok.
+- FEITO: roteiro ~/projetos/output/explica-arckhe-faxina-agentes/roteiro/pt.json (9 cenas, 3628 chars); configs explicavideos/examples/faxina-agentes{,-v2}.json; prepare ok.
 - FEITO: avatar 16:9 enviado estúdio, id 909b5bd551e64f31a889dfccbc6ed31f (manifest); baixador em fundo: OUT/v1/baixa.log -> v1/assets/nei-pt-b01.mp4.
 - FEITO: reel edicoes/2026-10-18-faxina-agentes (7 imagens ok); avatar id ea91abf67f744681bb8a1549c2f9c728 em avatar/video_id.txt; `fazer` em fundo (fazer.log).
 - FEITO: 10 ilustrações OUT/media; visual OUT/visual/pt-b01.json (gerar em OUT/video/gerar_visual.py, deixas OK, validar_visual OK).
