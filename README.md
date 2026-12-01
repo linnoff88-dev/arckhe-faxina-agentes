@@ -1,6 +1,6 @@
 # Faxina no setup do Claude e do Codex
 
-[![Faxina no setup](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-faxina-agentes/guia/)
+[![Faxina no setup](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-faxina-agentes/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -44,4 +44,4 @@ O script só lê arquivos locais: não chama API, não envia nada e não apaga n
 
 ## Licença
 
-MIT. Do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-faxina-agentes).
+MIT. Do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-faxina-agentes/guia/index.html).
