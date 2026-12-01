@@ -165,7 +165,7 @@ def main():
                     (f"<h2>{html.escape(l[3:])}</h2>" if l.startswith("## ") else "") for l in md[7:])
     pag = f"""<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Relatório da faxina</title><style>
-:root{{--bg:#0c0c10;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15}}
+:root{{--bg:#0a0a14;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15}}
 body{{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 Inter,system-ui,sans-serif;padding:24px 16px}}
 main{{max-width:960px;margin:auto}}h1,h2{{font-family:Sora,system-ui,sans-serif}}h2{{margin-top:32px;border-bottom:1px solid var(--line);padding-bottom:6px}}
 .g{{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}}

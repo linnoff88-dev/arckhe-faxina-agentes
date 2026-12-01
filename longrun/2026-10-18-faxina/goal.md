@@ -17,7 +17,7 @@ explicavideo v2 PT 16:9 (modo aula, ilustrações próprias + shots animados) e 
 - [ ] `build_block.py 1 --strict` → 0 warnings; `validar_visual.py` → OK
 - [ ] frame 0 mostra a capa do ganho com texto legível (recorte 3×)
 - [ ] `ls ~/projetos/reel7etapas/edicoes/*faxina*/build/video.mp4` → existe; validar → aprovado
-- [ ] `curl -sI https://linnoff88-dev.github.io/ (e `/guia/en/`, `/guia/es/`) → 200
+- [ ] `curl -sI https://linnoff88-dev.github.io/arckhe-faxina-agentes/ (e `/guia/en/`, `/guia/es/`) → 200
 - [ ] YouTube lives4: 2 ids (16:9 + reel) gravados em progress.md; links ao ARCKHÉytbot com o canal
 - [ ] portal: `grep -n faxina-agentes ~/projetos/portal/src/...` → card do projeto + 2 vídeos; push no origin
 - [ ] Telegram ARCKHÉ.DEV: id do tópico em progress.md + entrada no MENU

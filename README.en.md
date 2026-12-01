@@ -1,6 +1,6 @@
 # Clean up your Claude and Codex setup
 
-[![Setup cleanup](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Setup cleanup](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-faxina-agentes/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ This is a free guide to cleaning up the setup of anyone who uses Claude Code and
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-faxina-agentes/
 
 ## 🎬 Videos
 
 - Explainer 16:9: https://github.com/linnoff88-dev/arckhe-faxina-agentes/releases/download/video-v1.0.0/faxina-agentes-16x9.mp4
 - Reel 9:16: https://github.com/linnoff88-dev/arckhe-faxina-agentes/releases/download/video-v1.0.0/faxina-agentes-reel.mp4
-- Players in the guide: https://linnoff88-dev.github.io/
+- Players in the guide: https://linnoff88-dev.github.io/arckhe-faxina-agentes/
 
 ## The 6 steps
 
@@ -32,7 +32,7 @@ Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
 ## Run the script
 
 ```bash
-git clone https://github.com/linnoff88-dev/faxina-agentes
+git clone https://github.com/linnoff88-dev/arckhe-faxina-agentes
 cd faxina-agentes
 python3 scripts/varrer_historico.py --dias 60      # generates relatorio-faxina.md and relatorio-faxina.html
 tests/run.sh                                        # test with sample data
