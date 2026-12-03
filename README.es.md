@@ -44,4 +44,4 @@ El script solo lee archivos locales: no llama a ninguna API, no envía nada ni b
 
 ## Licencia
 
-MIT. De [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. De [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
