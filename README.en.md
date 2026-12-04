@@ -1,6 +1,6 @@
 # Clean up your Claude and Codex setup
 
-[![Setup cleanup](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-faxina-agentes/
+[![Setup cleanup](https://linnoff88-dev.github.io/arckhe-faxina-agentes/guia/)](https://linnoff88-dev.github.io/arckhe-faxina-agentes/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

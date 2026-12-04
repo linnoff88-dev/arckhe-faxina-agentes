@@ -1,6 +1,6 @@
 # Limpieza de la configuración de Claude y Codex
 
-[![Limpieza de la configuración](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-faxina-agentes/
+[![Limpieza de la configuración](https://linnoff88-dev.github.io/arckhe-faxina-agentes/guia/)](https://linnoff88-dev.github.io/arckhe-faxina-agentes/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
